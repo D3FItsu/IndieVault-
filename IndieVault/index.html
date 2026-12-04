@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IndieVault — Catálogo de jogos independentes</title>
+  <meta name="description" content="Descubra jogos indies, explore por gênero e leia avaliações da comunidade.">
+  <!-- Bootstrap (framework CSS): carregado ANTES do style.css -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Fontes (Google Fonts) -->
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-base="">
+
+  <!-- CABEÇALHO -->
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg container" data-bs-theme="dark" aria-label="Navegação principal">
+      <a class="navbar-brand logo" href="index.html">Indie<span>Vault</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+              aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <form class="busca ms-lg-4 my-3 my-lg-0" role="search" action="pages/jogos.html" method="get">
+          <input type="search" name="busca" placeholder="Buscar jogo..." aria-label="Buscar jogos">
+          <button type="submit">Buscar</button>
+        </form>
+        <ul class="navbar-nav menu ms-lg-auto">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="pages/jogos.html">Todos os jogos</a></li>
+          <li class="nav-item"><a class="nav-link" href="pages/sobre.html">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="pages/contato.html">Contato</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+      <div class="container hero-inner">
+        <div>
+          <h1>Jogos feitos por poucos, jogados por muitos.</h1>
+          <p class="lead">O IndieVault reúne jogos independentes de estúdios pequenos, organizados por gênero e avaliados por quem jogou.</p>
+          <a href="#jogos" class="btn">Explorar jogos</a>
+        </div>
+
+        <article class="destaque" aria-label="Jogo em destaque">
+          <img class="capa" src="img/capahollowknight.jpeg" alt="Capa Hollow Knight">
+          <div class="destaque-info">
+            <h2>Hollow Knight</h2>
+            <p>Hollow Knight é uma desafiadora aventura de ação em 2D. Você explorará cavernas sinuosas, lutará contra criaturas contaminadas e escapará de armadilhas complexas, tudo para resolver um antigo mistério há muito escondido.</p>
+            <p class="nota">★ 5,0 <span>· 1.240 avaliações</span></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- JOGOS INDIES -->
+    <section id="jogos" class="secao">
+      <div class="container">
+        <h2>Jogos indies</h2>
+        <p class="intro">Uma seleção de lançamentos e favoritos da comunidade.</p>
+      <form class="busca" role="search" id="form-busca-lista">
+          <input type="search" id="busca-lista" placeholder="Filtrar jogos pelo nome..." aria-label="Filtrar jogos pelo nome">
+          <button type="submit">Filtrar</button>
+        </form>
+        <p id="status-filtro" class="mb-3" aria-live="polite"></p>
+
+        <!-- Os cards são criados pelo script.js a partir da lista JOGOS -->
+        <div class="grade-jogos" id="grade-jogos"></div>
+        <p id="vazio" class="text-center py-5" style="display:none">Nenhum jogo encontrado com esse filtro.</p>
+        <a href="pages/jogos.html" class="btn mt-4">Ver todos os jogos</a>
+      </div>
+    </section>
+
+    <!-- GÊNEROS -->
+    <section id="generos" class="secao secao-escura">
+      <div class="container">
+        <h2>Gêneros</h2>
+        <p class="intro">Escolha pelo tipo de jogo que combina com o seu momento.</p>
+
+        <ul class="grade-generos">
+          <li><a href="#jogos" data-filtro="Aventura"><strong>Aventura</strong><span data-contagem="Aventura"></span></a></li>
+          <li><a href="#jogos" data-filtro="Plataforma"><strong>Plataforma</strong><span data-contagem="Plataforma"></span></a></li>
+          <li><a href="#jogos" data-filtro="Puzzle"><strong>Puzzle</strong><span data-contagem="Puzzle"></span></a></li>
+          <li><a href="#jogos" data-filtro="Estratégia"><strong>Estratégia</strong><span data-contagem="Estratégia"></span></a></li>
+          <li><a href="#jogos" data-filtro="Terror"><strong>Terror</strong><span data-contagem="Terror"></span></a></li>
+          <li><a href="#jogos" data-filtro="Simulação"><strong>Simulação</strong><span data-contagem="Simulação"></span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- AVALIAÇÕES -->
+    <section id="avaliacoes" class="secao">
+      <div class="container">
+        <h2>Avaliações da comunidade</h2>
+        <p class="intro">O que quem jogou tem a dizer.</p>
+
+        <div class="grade-avaliacoes">
+          <article class="avaliacao">
+            <p class="nota">★★★★★</p>
+            <h3>Undertale</h3>
+            <p>Terminei em uma noite e já quero jogar de novo. A trilha sonora é linda.</p>
+            <p class="autor">Marina, jogou por 9 horas</p>
+          </article>
+          <article class="avaliacao">
+            <p class="nota">★★★★☆</p>
+            <h3>Katana Zero</h3>
+            <p>Controles precisos e fases curtas. Ficou difícil no final, mas justo.</p>
+            <p class="autor">Rafael, jogou por 14 horas</p>
+          </article>
+          <article class="avaliacao">
+            <p class="nota">★★★★★</p>
+            <h3>The Binding of Isaac</h3>
+            <p>Cada partida é diferente. Estratégia de verdade, sem enrolação.</p>
+            <p class="autor">Beatriz, jogou por 32 horas</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+ <footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 IndieVault</p>
+  </div>
+</footer>
+
+  <!-- MODAL de detalhes do jogo -->
+  <div class="modal fade" id="modalJogo" tabindex="-1" aria-labelledby="modalTitulo" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title fs-4" id="modalTitulo"></h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body">
+          <img id="modalCapa" class="img-fluid rounded mb-3" src="" alt="">
+          <p><span class="tag" id="modalGenero"></span> <span class="nota" id="modalNota"></span></p>
+          <p id="modalDescricao" class="mb-0"></p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn" data-bs-dismiss="modal">Fechar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bibliotecas: jQuery, Bootstrap (JS) e plug-in jQuery Mask -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

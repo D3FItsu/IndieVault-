@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sobre — IndieVault</title>
+  <meta name="description" content="Conheça o IndieVault, um catálogo de jogos independentes.">
+  <!-- Bootstrap (framework CSS) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Fontes (Google Fonts) -->
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-base="../">
+  <!-- CABEÇALHO (navbar do Bootstrap) -->
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg container" data-bs-theme="dark" aria-label="Navegação principal">
+      <a class="navbar-brand logo" href="../index.html">Indie<span>Vault</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+              aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <form class="busca ms-lg-4 my-3 my-lg-0" role="search" action="jogos.html" method="get">
+          <input type="search" name="busca" placeholder="Buscar jogo..." aria-label="Buscar jogos">
+          <button type="submit">Buscar</button>
+        </form>
+        <ul class="navbar-nav menu ms-lg-auto">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="jogos.html">Todos os jogos</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="sobre.html">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+  <section class="pagina-topo">
+    <div class="container">
+      <h1>Sobre o IndieVault</h1>
+      <p class="lead mb-0">Um catálogo para descobrir jogos feitos por times pequenos.</p>
+    </div>
+  </section>
+
+    <section class="secao">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <h2>O que é o IndieVault</h2>
+            <p>O IndieVault reúne jogos independentes em um só lugar. A ideia é facilitar a descoberta: você navega pelos gêneros, busca pelo nome e abre os detalhes de cada jogo.</p>
+            <p>O site foi criado como Projeto Integrador da disciplina de Programação Web I (ADS), para praticar HTML, CSS, Bootstrap, JavaScript e jQuery.</p>
+          </div>
+          <div class="col-lg-6">
+            <div class="row g-3">
+          <div class="col-sm-6">
+            <div class="card card-iv h-100"><div class="card-body">
+              <h2 class="h5">Explore por gênero</h2>
+              <p class="mb-0">Clique num gênero para ver só os jogos daquele tipo.</p>
+            </div></div>
+          </div>
+          <div class="col-sm-6">
+            <div class="card card-iv h-100"><div class="card-body">
+              <h2 class="h5">Veja os detalhes</h2>
+              <p class="mb-0">Clique num jogo para abrir uma janela com capa, nota e descrição.</p>
+            </div></div>
+          </div>
+          <div class="col-sm-6">
+            <div class="card card-iv h-100"><div class="card-body">
+              <h2 class="h5">Busque pelo nome</h2>
+              <p class="mb-0">A busca filtra a lista enquanto você digita.</p>
+            </div></div>
+          </div>
+          <div class="col-sm-6">
+            <div class="card card-iv h-100"><div class="card-body">
+              <h2 class="h5">Fale com a gente</h2>
+              <p class="mb-0">Use a página de contato para mandar sugestões de jogos.</p>
+            </div></div>
+          </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="alert alert-warning mt-5 mb-0" role="alert">
+          <strong>Créditos e avisos.</strong> Este é um projeto acadêmico, sem fins comerciais. Os nomes e as capas dos jogos pertencem aos seus respectivos estúdios e aparecem aqui apenas de forma ilustrativa. As notas e as avaliações são exemplos fictícios.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 IndieVault — Projeto acadêmico de Programação Web I</p>
+    </div>
+  </footer>
+
+  <!-- Bibliotecas: jQuery, Bootstrap (JS) e plug-in jQuery Mask -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/script.js"></script>
+</body>
+</html>
