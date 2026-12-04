@@ -16,7 +16,7 @@ O IndieVault é um site de catálogo de Jogos Indies. Na N2 o site ganhou Bootst
 # Tecnologias, bibliotecas e plug-ins
 - HTML5 semântico e CSS3 próprio (variáveis, Flexbox, Grid, media queries)
 - **Bootstrap 5.3.3**: navbar, grid, cards, modal, alertas e formulários
-- **JavaScript puro**: renderização dos cards, modal de detalhes, validação do formulário
+- **JavaScript**: renderização dos cards, modal de detalhes, validação do formulário
 - **jQuery 3.7.1**: filtros por gênero e por nome (com efeito `fadeIn`), contador de caracteres
 - **jQuery Mask 1.14.16** (plug-in): máscara do telefone
 
